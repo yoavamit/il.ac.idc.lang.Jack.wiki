@@ -1,0 +1,1 @@
+* Modify compiler model to represent terminals (string identifiers, and grammar rules)
